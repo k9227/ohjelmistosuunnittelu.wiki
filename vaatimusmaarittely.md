@@ -33,10 +33,24 @@
 ## Asiakastarina
 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
+###Sidosryhmät:
+- opiskelija
+- opettaja
+- ohjaaja
+- pomo (toimeksiantaja)
+- väärinkäyttäjä
+
+###profiilit:
+- [profiili 1](https://github.com/k9227/ohjelmistosuunnittelu/wiki/Persoona-1)
+- [profiili 2](https://github.com/k9227/ohjelmistosuunnittelu/wiki/Persoona-2)
+- [profiili 3](https://github.com/k9227/ohjelmistosuunnittelu/wiki/Persoona-3)
+- [profiili 4](https://github.com/k9227/ohjelmistosuunnittelu/wiki/Persoona-4)
+- [profiili 5](https://github.com/k9227/ohjelmistosuunnittelu/wiki/Persoona-5)
+- [profiili 6](https://github.com/k9227/ohjelmistosuunnittelu/wiki/Persoona-6)
 
 ## Sidosryhmäkuva (Stakeholder map)
 
-![](https://i.imgur.com/yFW0kjw.png)
+![](https://i.imgur.com/ccwXsrK.png)
 
 ## Asiakaspolku (Customer Journey)
 
