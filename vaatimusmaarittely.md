@@ -71,35 +71,32 @@
 
 ## Yleiset käyttötapaukset (General Use Cases)
 
-
-
-
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
-
-
+- varma toimivuus
+- helppokäyttöisyys
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
 
-
 ### Suorituskyky? (Performance)
-
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Suorituskyky | Kuka vastaa | 
-| REQ00x | Vaatimus? | Suorituskyky | Kuka vastaa | 
-| REQ00x | Vaatimus? | Suorituskyky | Kuka vastaa | 
+- mahdollisimman kevyt
+- varma toimivuus
 
 ### Luotettavuus?
-
+- tietojen varmuuskopiointi
+- aina toiminnassa
 
 ### Tietoturva?
-
+- autentikointi
+- sivuston suojaus
+- tietojen kryptaus
 
 ### Käytettävyys
-
-
-
+- helppo käyttää
+- monikielinen
+- otettava huomioon rajoittuneet käyttäjät (esim. näkövamma)
+- mahd. mobiilikäyttöliittymä
 
 ## Palvelu MockUp-prototyyppi
+[Linkki palvelun prototyyppiin](https://www.fluidui.com/editor/live/livePreview/cF83cUVOR3hQS1hiMUZ0U3kwbzB0ckc3YlhEazZTbHJXNA==)
 
 
 
