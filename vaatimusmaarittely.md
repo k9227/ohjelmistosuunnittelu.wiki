@@ -66,8 +66,9 @@ Jonkin ajan kuluttua työ on käynyt arvionnin läpi, ja Olli saa tästä sähk�
 ![](http://i.imgur.com/5H2kA5C.png)
 
 ## Yleiset käyttötapaukset (General Use Cases)
-![](http://i.imgur.com/EMh7MTC.png)
-
+![](http://i.imgur.com/EMh7MTC.png)  
+* [Use case 1](https://github.com/k9227/ohjelmistosuunnittelu/wiki/Use-case-1)  
+* [Use case 2](https://github.com/k9227/ohjelmistosuunnittelu/wiki/Use-case-2)  
 
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
 | Id | Vaatimuksen kuvaus | kategoria |
@@ -120,17 +121,18 @@ Jonkin ajan kuluttua työ on käynyt arvionnin läpi, ja Olli saa tästä sähk�
 ## Tärkeimmät tunnistetut ominaisuudet (Features)
 | Ominaisuus | Prioriteetti |
 |:-:|:-:|
-| Arvostelun tilan tarkkailu | matala |
-| salasana unohtui | korkea |
-| kirjautuminen | tarkkailu | erittäin korkea |
+| [kirjautuminen](https://github.com/k9227/ohjelmistosuunnittelu/wiki/Ominaisuus-1) | tarkkailu | erittäin korkea |
+| [Arvostelun tilan tarkkailu](https://github.com/k9227/ohjelmistosuunnittelu/wiki/Ominaisuus-2) | matala |
+| [salasana unohtui](https://github.com/k9227/ohjelmistosuunnittelu/wiki/Ominaisuus-3) | korkea |
+
 
 ## Julkaisun suunnitelma
 
 | Aika + Ominaisuuus | Vastuu | Prioriteetti |
 |:-:|:-:|:-:|
-| 1.1.2017 [Ominaisuus 1]() | Pentti | korkea |
-| 1.4.2017 [Ominaisuus 2]() | Pentti | korkea |
-| 15.4.2017 [Ominaisuus 3]() | Pentti | korkea |
+| 1.1.2017 [Ominaisuus 1](https://github.com/k9227/ohjelmistosuunnittelu/wiki/Ominaisuus-1) | Pentti | erittäin korkea |
+| 15.4.2017 [Ominaisuus 3](https://github.com/k9227/ohjelmistosuunnittelu/wiki/Ominaisuus-3) | Pentti | korkea |
+| 30.4.2017 [Ominaisuus 2](https://github.com/k9227/ohjelmistosuunnittelu/wiki/Ominaisuus-2) | Pentti | matala |
 
 
 
