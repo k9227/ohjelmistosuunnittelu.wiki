@@ -121,7 +121,7 @@ Jonkin ajan kuluttua työ on käynyt arvionnin läpi, ja Olli saa tästä sähk�
 ## Tärkeimmät tunnistetut ominaisuudet (Features)
 | Ominaisuus | Prioriteetti |
 |:-:|:-:|
-| [kirjautuminen](https://github.com/k9227/ohjelmistosuunnittelu/wiki/Ominaisuus-1) | tarkkailu | erittäin korkea |
+| [kirjautuminen](https://github.com/k9227/ohjelmistosuunnittelu/wiki/Ominaisuus-1) | erittäin korkea |
 | [Arvostelun tilan tarkkailu](https://github.com/k9227/ohjelmistosuunnittelu/wiki/Ominaisuus-2) | matala |
 | [salasana unohtui](https://github.com/k9227/ohjelmistosuunnittelu/wiki/Ominaisuus-3) | korkea |
 
