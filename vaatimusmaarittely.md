@@ -23,24 +23,30 @@
 
 ### Palvelukuvaus
 
+Palvelun on tarkoituksena tarjota opinnäytetyön arviointi sähköisenä. Opiskelija pystyy lataamaan työn palveluun, ja samaa palvelua käyttäen kaikki työnarviointiin osallistuvat pystyvät näkemään
+arvioimaan, sekä kommentoimaan sitä. Palvelun on myös tarkoituksena selkeyttää arvosteltavia kohtia. 
 
 ### Vaatimusmäärittelytyön tilaaja
-
+Karo Saharinen
 
 ### Vaatimusmäärittelyn toimittaja
-
+Mikke Passi
 
 ## Asiakastarina
+Olli Opiskelija opiskelee JAMK:issa. Hän on saanut opinnäytetyönsä valmiiksi, ja päättää ladata sen arviontipalveluun. Olli suuntaa kyseisen sivuston verkko-osoitteeseen, ja kirjautuu sisään saamillaan tunnuksilla.
+Olli siirtyy ala-sivulle jossa hän pystyy lähettämään työnsä. Kyseisellä sivustolla on painike jossa lukee "lataa opinnäytetösi palveluun", olli painaa kyseistä painiketta ja etsii työn avautuvan ikkunan avulla.
+Hän viellä tarkistaa tiedoston olevan oikea, jonka jälkeen hän lähettää työn paveluun. Tämän jälkeen Olli siirtyy automaattisesti sivulle, joka pyytää häneltä itsearviontia. Tälle sivulle pääsee myös halutessaan jälkikäteen, mutta Olli päättää täyttää sen heti.
+Jonkin ajan kuluttua työ on käynyt arvionnin läpi, ja Olli saa tästä sähköpostiinsa ilmoituksen. Olli kirjautuu jälleen palveluun jolloin hän pääsee näkemään työstään saamansa arvion.
 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
-###Sidosryhmät:
+### Sidosryhmät:
 - opiskelija
 - opettaja
 - ohjaaja
 - pomo (toimeksiantaja)
 - väärinkäyttäjä
 
-###profiilit:
+### profiilit:
 - [profiili 1](https://github.com/k9227/ohjelmistosuunnittelu/wiki/Persoona-1)
 - [profiili 2](https://github.com/k9227/ohjelmistosuunnittelu/wiki/Persoona-2)
 - [profiili 3](https://github.com/k9227/ohjelmistosuunnittelu/wiki/Persoona-3)
@@ -56,44 +62,55 @@
 
 ![](http://i.imgur.com/8VHXjWA.png)
 
-## Tuotteen yleisiä vaatimuksia ja rajoituksia (General Requirements and restrictions)
-
-
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| GENREQ001 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| GENREQ002 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| GENREQ003 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| GENREQ004 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| GENREQ005 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-
-
+## Tarttumapaikkakuvaus (Touchpoint Diagram)
+![](http://i.imgur.com/5H2kA5C.png)
 
 ## Yleiset käyttötapaukset (General Use Cases)
+![](http://i.imgur.com/EMh7MTC.png)
+
 
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
-- varma toimivuus
-- helppokäyttöisyys
+| Id | Vaatimuksen kuvaus | kategoria |
+|:-:|:-:|:-:|
+| TV001 | varma toimivuus  | käytettävyys | 
+| TV002 | helppokäyttöisyys | käytettävyys | 
+| TV003 | helppo käyttää | käytettävyys | 
+| TV004 | monikielinen (suomi,ruotsi ja englanti) | käytettävyys |
+| TV005 | otettava huomioon rajoittuneet käyttäjät (esim. näkövamma) | käytettävyys |
+| TV006 | mahd. mobiilikäyttöliittymä | käytettävyys |
+| TV007 | helppo käyttää | käytettävyys |
+
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
+| Id | Vaatimuksen kuvaus | kategoria |
+|:-:|:-:|:-:|
+| ET001 | toimittava kaikilla yleisimmillä selaimilla | ei-toiminnallinen | 
+| ET002 | toimittava mobiililaitteilla  | ei-toiminnallinen | 
+| ET003 | arvioinnin tila oltava nähtävissä  | ei-toiminnallinen | 
+
 
 ### Suorituskyky? (Performance)
-- mahdollisimman kevyt
-- varma toimivuus
+| Id | Vaatimuksen kuvaus | kategoria |
+|:-:|:-:|:-:|
+| SK001 | sivuston kestettävä kävijämassa | suorituskyky | 
+| SK002 | sivuston tulee olla responsiivinen (maks. n. 2 sek sivulataukset) | suorituskyky | 
+
 
 ### Luotettavuus?
-- tietojen varmuuskopiointi
-- aina toiminnassa
+| Id | Vaatimuksen kuvaus | kategoria |
+|:-:|:-:|:-:|
+| LV001 | tietojen varmuuskopiointi | luotettavuus | 
+| LV002 | aina toiminnassa | luotettavuus | 
+| LV003 | lähettetyjen tiedostojen tallentaminen täytyy olla luotettava | luotettavuus | 
+
 
 ### Tietoturva?
-- autentikointi
-- sivuston suojaus
-- tietojen kryptaus
+| Id | Vaatimuksen kuvaus | kategoria |
+|:-:|:-:|:-:|
+| TT001 | autentikointi | tietoturva | 
+| TT002 | sivuston suojaus | tietoturva | 
+| TT003 | tietojen kryptaus | tietoturva | 
 
-### Käytettävyys
-- helppo käyttää
-- monikielinen
-- otettava huomioon rajoittuneet käyttäjät (esim. näkövamma)
-- mahd. mobiilikäyttöliittymä
+
 
 ## Palvelu MockUp-prototyyppi
 [Linkki palvelun prototyyppiin](https://www.fluidui.com/editor/live/livePreview/cF83cUVOR3hQS1hiMUZ0U3kwbzB0ckc3YlhEazZTbHJXNA==)
@@ -101,77 +118,21 @@
 
 
 ## Tärkeimmät tunnistetut ominaisuudet (Features)
-
+| Ominaisuus | Prioriteetti |
+|:-:|:-:|
+| Arvostelun tilan tarkkailu | matala |
+| salasana unohtui | korkea |
+| kirjautuminen | tarkkailu | erittäin korkea |
 
 ## Julkaisun suunnitelma
 
-| Aika + Ominaisuuus | Kuvaus | Vastuu | Prioriteetti |
-|:-:|:-:|:-:|:-:|
-| 1.1.201x [Ominaisuus 1](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-| 1.4.201x [Ominaisuus 2](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-| 15.4.201x [Ominaisuus 3](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-| 5.5.201x [Ominaisuus 4](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-
-
-# Palvelun/ohjelmiston arkkitehtuuri 
-
-### Yleinen sijoittelunäkymä (Deployment diagram )
+| Aika + Ominaisuuus | Vastuu | Prioriteetti |
+|:-:|:-:|:-:|
+| 1.1.2017 [Ominaisuus 1]() | Pentti | korkea |
+| 1.4.2017 [Ominaisuus 2]() | Pentti | korkea |
+| 15.4.2017 [Ominaisuus 3]() | Pentti | korkea |
 
 
 
-# Arkkitehtuuriin/teknologiaan liityvät vaatimukset
-
-### Ylläpito (Maintenance)
-
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Yllläpito | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tekninen | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-
-### Yleinen tietokantakuvaus (Database ER-diagram)
-
-ER-kaavio
-
-
-# Testauksen vaatimukset (Testing requirements)
-
-### Testattavuus
-
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
-
-
-
-# Tunnistetut riskit ja testikohteet
-
-  * Riski -> Testaustarve
-  * Vaatimus -> Testaustarve
-
-
-
-### Dokumentit, standardit ja lähteet
-
-qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora 
-incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, 
-quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur?
-
-
-*Lähteet*
-
-| ID | Lähde | Kuvaus | Linkki | 
-|:-:|:-:|:-:|:-:| 
-| Id0 | Wikipedia | Vaatimusmäärittely |   https://fi.wikipedia.org/wiki/Ohjelmiston_vaatimusm%C3%A4%C3%A4rittely
-- | 
-| - | -  | - | 
-| - | -  | - | 
-| - | -  | - | 
 
 
